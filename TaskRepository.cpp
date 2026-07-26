@@ -48,7 +48,7 @@ void TaskRepository::saveAll(std::vector<Task>& vTasks){
 void TaskRepository::updateTask(Task& updatedTask){
     std::vector<Task> tasks = loadFromFile();
 
-    for(Task t : tasks){
+    for(Task& t : tasks){
         if(t.getTitle() == updatedTask.getTitle()){
             t = updatedTask;
 
